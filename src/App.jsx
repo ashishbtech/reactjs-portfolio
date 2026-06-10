@@ -1,34 +1,31 @@
-import React from 'react'
-import { BrowserRouter as Router , Routes , Route} from 'react-router-dom'
+import React from "react";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
 
+import Home from "./pages/Home";
+import Work from "./pages/Work";
+import Skills from "./pages/Skills";
+import About from "./pages/About";
+import Connect from "./pages/Connect";
 
-import Navbar from './components/Navbar'
-import Footer from './components/Footer'
-
-import Home from './pages/Home'
-import Skills from './pages/Skills'
-import Work from './pages/Work'
-import About from './pages/About'
-import Connect from './pages/Connect'
-
+import Footer from "./components/Footer";
 
 const App = () => {
-  return(
+  return (
     <Router>
-      <Navbar/>
-
+      <Navbar />
 
       <Routes>
-        <Route path='/' element={<Home/>} />
-        <Route path='/skills' element={<Skills/>} />
-        <Route path='/work' element={<Work/>} />
-        <Route path='/about' element={<About/>} />
-        <Route path='/connect' element={<Connect/>} />
-        
+        <Route path="/" element={<Home />} />
+        <Route path="/skills" element={<Skills />} />
+        <Route path="/work" element={<Work />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/connect" element={<Connect />} />
       </Routes>
-      <Footer/>
-    </Router>
-  )
-}
 
-export default App
+      <Footer />
+    </Router>
+  );
+};
+
+export default App;
